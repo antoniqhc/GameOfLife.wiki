@@ -1,1 +1,3 @@
-![Image](https://giphy.com/gifs/l2SqhF7RpMK2Tpd3G)Welcome to the GameOfLife wiki!
+Welcome to the GameOfLife wiki!
+
+![Demo](https://github.com/antoniqhc/GameOfLife/blob/master/GameOfLife.gif)
